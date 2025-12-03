@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-#define MAX_ROOMS 5
+#define MAX_ROOMS 10
 
 // Room structure
 struct Room {
@@ -269,6 +269,7 @@ int main() {
 //     }
 //     fclose(file);
 // }
+
 
 
 
